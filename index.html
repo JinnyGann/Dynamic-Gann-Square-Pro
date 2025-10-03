@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Gann Square Pro - الدليل الشامل الاحترافي</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            color: #1e293b;
+            line-height: 1.9;
+            font-size: 17px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 20px 80px rgba(0,0,0,0.5);
+        }
+        
+        /* Header - تحسينات خرافية */
+        .header {
+            background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 50%, #0ea5e9 100%);
+            color: white;
+            padding: 80px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="rgba(255,255,255,0.03)"/></svg>');
+            opacity: 0.5;
+        }
+        
+        .header h1 {
+            font-size: 56px;
+            margin-bottom: 25px;
+            text-shadow: 3px 3px 8px rgba(0,0,0,0.4);
+            font-weight: 900;
+            letter-spacing: 1px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header .subtitle {
+            font-size: 26px;
+            margin-bottom: 35px;
+            font-weight: 600;
+            color: #f0f9ff;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header .features {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .feature-badge {
+            background: rgba(255,255,255,0.25);
+            padding: 18px 35px;
+            border-radius: 35px;
+            font-size: 19px;
+            font-weight: 700;
+            backdrop-filter: blur(15px);
+            border: 2px solid rgba(255,255,255,0.3);
+            transition: all 0.3s;
+        }
+        
+        .feature-badge:hover {
+            background: rgba(255,255,255,0.35);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        /* Navigation - محسّن */
+        .nav {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            padding: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            border-bottom: 3px solid #0ea5e9;
+        }
+        
+        .nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .nav a {
+            color: #0c4a6e;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            transition: all 0.3s;
+            font-weight: 700;
+            font-size: 16px;
+            background: white;
+            border: 2px solid transparent;
+        }
+        
+        .nav a:hover {
+            background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(3,105,161,0.4);
+            border-color: #0ea5e9;
+        }
+        
+        /* Content - ألوان محسّنة */
+        .content {
+            padding: 50px;
+            background: #fafafa;
+        }
+        
+        .section {
+            margin-bottom: 70px;
+            scroll-margin-top: 100px;
+            background: white;
+            padding: 45px;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+        
+        .section-title {
+            font-size: 42px;
+            color: #0c4a6e;
+            margin-bottom: 35px;
+            padding-bottom: 20px;
+            border-bottom: 4px solid #f59e0b;
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-weight: 900;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .section-subtitle {
+            font-size: 32px;
+            color: #0369a1;
+            margin: 35px 0 25px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+        }
+        
+        .section-subsubtitle {
+            font-size: 24px;
+            color: #0284c7;
+            margin: 25px 0 18px 0;
+            font-weight: 700;
+        }
+        
+        .text-block {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-right: 6px solid #0ea5e9;
+            color: #0c4a6e;
+            font-size: 17px;
+            line-height: 2;
+        }
+        
+        .text-block p {
+            color: #0c4a6e;
+        }
+        
+        .text-block strong {
+            color: #075985;
+            font-weight: 800;
+        }
+        
+        .text-block ul, .text-block ol {
+            margin: 15px 0;
+            padding-right: 30px;
+        }
+        
+        .text-block li {
+            margin: 10px 0;
+            color: #0c4a6e;
+        }
+        
+        /* Highlight Box - ذهبي فاخر */
+        .highlight-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #fbbf24 100%);
+            padding: 35px;
+            border-radius: 18px;
+            margin: 35px 0;
+            box-shadow: 0 8px 30px rgba(251,191,36,0.4);
+            border: 3px solid #f59e0b;
+        }
+        
+        .highlight-box h3 {
+            color: #78350f;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: 900;
+        }
+        
+        .highlight-box p, .highlight-box li {
+            color: #78350f;
+            font-size: 17px;
+            font-weight: 600;
+        }
+        
+        .highlight-box strong {
+            color: #451a03;
+            font-weight: 900;
+        }
+        
+        /* Success Box - أخضر نابض */
+        .success-box {
+            background: linear-gradient(135deg, #d1fae5 0%, #6ee7b7 50%, #10b981 100%);
+            padding: 35px;
+            border-radius: 18px;
+            margin: 35px 0;
+            border: 3px solid #059669;
+            box-shadow: 0 8px 30px rgba(16,185,129,0.4);
+        }
+        
+        .success-box h3 {
+            color: #064e3b;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: 900;
+        }
+        
+        .success-box p, .success-box li {
+            color: #064e3b;
+            font-size: 17px;
+            font-weight: 600;
+        }
+        
+        .success-box strong {
+            color: #022c22;
+            font-weight: 900;
+        }
+        
+        /* Warning Box - أحمر قوي */
+        .warning-box {
+            background: linear-gradient(135deg, #fee2e2 0%, #fca5a5 50%, #ef4444 100%);
+            padding: 35px;
+            border-radius: 18px;
+            margin: 35px 0;
+            border: 3px solid #dc2626;
+            box-shadow: 0 8px 30px rgba(239,68,68,0.4);
+        }
+        
+        .warning-box h2, .warning-box h3 {
+            color: #7f1d1d;
+            margin-bottom: 20px;
+            font-size: 28px;
+            font-weight: 900;
+        }
+        
+        .warning-box p, .warning-box li {
+            color: #7f1d1d;
+            font-size: 17px;
+            font-weight: 600;
+        }
+        
+        .warning-box strong {
+            color: #450a0a;
+            font-weight: 900;
+        }
+        
+        /* Info Box - أزرق سماوي */
+        .info-box {
+            background: linear-gradient(135deg, #dbeafe 0%, #93c5fd 50%, #3b82f6 100%);
+            padding: 35px;
+            border-radius: 18px;
+            margin: 35px 0;
+            border: 3px solid #2563eb;
+            box-shadow: 0 8px 30px rgba(59,130,246,0.4);
+        }
+        
+        .info-box p, .info-box li, .info-box strong {
+            color: #1e3a8a;
+            font-size: 17px;
+            font-weight: 700;
+        }
+        
+        /* Checklist - محسّن */
+        .checklist {
+            list-style: none;
+            padding-right: 0;
+        }
+        
+        .checklist li {
+            padding: 18px 20px;
+            margin: 12px 0;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            border-right: 5px solid #10b981;
+            font-weight: 600;
+            color: #0c4a6e;
+            transition: all 0.3s;
+        }
+        
+        .checklist li:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+        }
+        
+        .checklist li:before {
+            content: "✅ ";
+            margin-left: 12px;
+            font-size: 22px;
+        }
+        
+        /* Feature Grid - كروت فاخرة */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 35px 0;
+        }
+        
+        .feature-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+            transition: all 0.3s;
+            border-top: 5px solid #0ea5e9;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+            border-top-color: #f59e0b;
+        }
+        
+        .feature-card h4 {
+            color: #0c4a6e;
+            margin-bottom: 18px;
+            font-size: 24px;
+            font-weight: 900;
+        }
+        
+        .feature-card p {
+            color: #334155;
+            font-size: 16px;
+            line-height: 1.9;
+            font-weight: 500;
+        }
+        
+        .feature-card ul {
+            color: #475569;
+            padding-right: 25px;
+            margin-top: 15px;
+        }
+        
+        .feature-card li {
+            margin: 8px 0;
+            font-weight: 600;
+            color: #0c4a6e;
+        }
+        
+        .feature-card strong {
+            color: #0369a1;
+            font-weight: 800;
+        }
+        
+        /* Settings Table - جدول فاخر */
+        .settings-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 35px 0;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        .settings-table th {
+            background: linear-gradient(135deg, #0c4a6e 0%, #0369a1 100%);
+            color: white;
+            padding: 25px;
+            text-align: right;
+            font-size: 20px;
+            font-weight: 800;
+        }
+        
+        .settings-table td {
+            padding: 25px;
+            border-bottom: 1px solid #e2e8f0;
+            background: white;
+            color: #0c4a6e;
+            font-size: 17px;
+            font-weight: 600;
+        }
+        
+        .settings-table tr:hover td {
+            background: #f0f9ff;
+        }
+        
+        /* Code Block - كود فاخر */
+        .code-block {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #10b981;
+            padding: 30px;
+            border-radius: 15px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 25px 0;
+            border: 3px solid #0ea5e9;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+            font-size: 16px;
+            line-height: 2;
+            font-weight: 700;
+        }
+        
+        /* CTA Section - دعوة للعمل خرافية */
+        .cta-section {
+            background: linear-gradient(135deg, #b91c1c 0%, #dc2626 50%, #ef4444 100%);
+            color: white;
+            padding: 70px 50px;
+            text-align: center;
+            margin: 70px 0;
+            border-radius: 25px;
+            box-shadow: 0 15px 50px rgba(185,28,28,0.5);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        
+        .cta-section h2 {
+            font-size: 48px;
+            margin-bottom: 25px;
+            font-weight: 900;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+        
+        .cta-section p {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            color: #b91c1c;
+            padding: 22px 60px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 24px;
+            font-weight: 900;
+            margin-top: 35px;
+            transition: all 0.3s;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 1;
+            border: 3px solid white;
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.08);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.4);
+            background: white;
+        }
+        
+        /* Footer - فوتر فاخر */
+        .footer {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            padding: 50px;
+            text-align: center;
+        }
+        
+        .footer p {
+            margin: 12px 0;
+            font-size: 16px;
+        }
+        
+        .footer strong {
+            color: #fbbf24;
+            font-weight: 800;
+        }
+        
+        .footer a {
+            color: #fbbf24;
+            text-decoration: none;
+            font-weight: 700;
+        }
+        
+        .footer a:hover {
+            color: #fcd34d;
+            text-decoration: underline;
+        }
+        
+        /* Responsive - موبايل */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 36px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+            
+            .nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .content {
+                padding: 25px;
+            }
+            
+            .section {
+                padding: 25px;
+            }
+        }
+        
+        /* Print Styles */
+        @media print {
+            .nav, .cta-section {
+                display: none;
+            }
+            
+            body {
+                background: white;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+        
+        /* إضافات للقراءة السلسة */
+        p {
+            color: #334155;
+            font-weight: 500;
+        }
+        
+        strong {
+            color: #0c4a6e;
+            font-weight: 800;
+        }
+        
+        ul li, ol li {
+            color: #475569;
+            font-weight: 500;
+        }
+        
+        h3 {
+            color: #0369a1;
+        }
+        
+        h4 {
+            color: #0c4a6e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🎯 Dynamic Gann Square Pro</h1>
+            <div class="subtitle">الدليل الشامل بالعربي - نظام تداول احترافي متكامل</div>
+            <div class="features">
+                <div class="feature-badge">📊 تحليل ديناميكي</div>
+                <div class="feature-badge">🐳 تتبع الحيتان</div>
+                <div class="feature-badge">📈 مستويات ذكية</div>
+                <div class="feature-badge">⚡ تلقائي بالكامل</div>
+            </div>
+        </div>
+        
+        <!-- Navigation -->
+        <nav class="nav">
+            <ul>
+                <li><a href="#intro">المقدمة</a></li>
+                <li><a href="#why">لماذا تشترك؟</a></li>
+                <li><a href="#settings">الإعدادات</a></li>
+                <li><a href="#levels">المستويات</a></li>
+                <li><a href="#tracking">تتبع السعر</a></li>
+                <li><a href="#vwap">تحليل الحيتان</a></li>
+                <li><a href="#advanced">المتقدم</a></li>
+                <li><a href="#tips">نصائح</a></li>
+                <li><a href="#scenarios">سيناريوهات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Content -->
+        <div class="content">
+            
+            <!-- Introduction -->
+            <section id="intro" class="section">
+                <h2 class="section-title">🔥 ليه المؤشر ده مختلف؟</h2>
+                
+                <div class="highlight-box">
+                    <h3>تخيل إنك عندك نظام كامل متكامل بيجمع:</h3>
+                    <ul class="checklist">
+                        <li><strong>أسرار التحليل الهندسي</strong> من أساطير التداول</li>
+                        <li><strong>تتبع الحيتان والمؤسسات الكبيرة</strong> (Smart Money)</li>
+                        <li><strong>مستويات دعم ومقاومة ديناميكية</strong> بتتحدث لوحدها</li>
+                        <li><strong>تحليل الاتجاهات التلقائي</strong> بدون رسم يدوي</li>
+                    </ul>
+                </div>
+                
+                <div class="text-block">
+                    <p><strong>المؤشر ده مش بس خطوط على الشارت</strong> - ده نظام احترافي متكامل بيوفر عليك ساعات من التحليل اليدوي! ⚡</p>
+                </div>
+            </section>
+            
+            <!-- Why Subscribe -->
+            <section id="why" class="section">
+                <h2 class="section-title">💎 ليه تشترك في المؤشر ده؟</h2>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>⏰ وفر وقتك ومجهودك</h4>
+                        <p>بدلاً من ساعات التحليل اليدوي، المؤشر يعمل كل حاجة تلقائياً في ثواني. رسم المستويات، تتبع الحيتان، تحليل الاتجاهات - كله أوتوماتيك!</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>🎯 دقة احترافية مبنية على علم</h4>
+                        <p>مبادئ هندسية مثبتة من أساطير التداول، حسابات رياضية دقيقة (مش تخمين)، تحليل حجم مؤسسي، وتتبع اتجاهات علمي منظم.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>📊 كل حاجة في مكان واحد</h4>
+                        <p>مش محتاج 10 مؤشرات! الدعم والمقاومة، تحليل المؤسسات، تتبع الاتجاهات، التحليل الهندسي، التوقيتات الزمنية، والقنوات - كله في مؤشر واحد!</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>⚙️ يناسب كل أنواع التداول</h4>
+                        <p>سواء كنت متداول يومي، سوينج، أو مستثمر طويل المدى. فوركس، أسهم، ذهب، أو كريبتو. المؤشر يتكيف مع أسلوبك!</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>🎨 سهل الاستخدام رغم قوته</h4>
+                        <p>واجهة واضحة ومنظمة، إعدادات مرنة، إشارات بصرية واضحة، ودليل شامل بالعربي (اللي قدامك ده).</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>🐳 تتبع المال الذكي</h4>
+                        <p>شوف فين الحيتان والمؤسسات الكبيرة اشترت وباعت. تعرف السعر الحقيقي اللي اتداول عنده أكبر فلوس. تداول معاهم مش ضدهم!</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Main Settings -->
+            <section id="settings" class="section">
+                <h2 class="section-title">📊 القسم الأول: الإعدادات الرئيسية</h2>
+                
+                <h3 class="section-subtitle">⚙️ Mode (طريقة العمل)</h3>
+                <div class="text-block">
+                    <p><strong>الخيارات:</strong></p>
+                    <ul>
+                        <li><strong>Lookback:</strong> الأفضل للتداول العادي (يشوف آخر X شمعة)</li>
+                        <li><strong>Select Candle:</strong> للتحليل المتقدم (تختار شمعة معينة بنفسك)</li>
+                    </ul>
+                    <p><strong>التوصية:</strong> استخدم <strong>Lookback</strong> للتداول اليومي ✅</p>
+                </div>
+                
+                <h3 class="section-subtitle">🔢 Lookback Period (فترة التحليل)</h3>
+                <div class="text-block">
+                    <p><strong>الوصف:</strong> عدد الشموع اللي المؤشر هيحللها ورا</p>
+                    
+                    <table class="settings-table">
+                        <tr>
+                            <th>نوع السوق</th>
+                            <th>الإعداد الموصى به</th>
+                        </tr>
+                        <tr>
+                            <td>الذهب والمعادن</td>
+                            <td>360-480 شمعة</td>
+                        </tr>
+                        <tr>
+                            <td>الفوركس</td>
+                            <td>240-360 شمعة</td>
+                        </tr>
+                        <tr>
+                            <td>الأسهم</td>
+                            <td>200-300 شمعة</td>
+                        </tr>
+                        <tr>
+                            <td>الكريبتو</td>
+                            <td>150-250 شمعة</td>
+                        </tr>
+                    </table>
+                    
+                    <div class="info-box">
+                        <strong>قاعدة ذهبية:</strong> كل ما الفترة أطول، المستويات أقوى بس أبطأ في التحديث ⚖️
+                    </div>
+                </div>
+                
+                <h3 class="section-subtitle">📏 Ratio (نسبة الحساب)</h3>
+                <div class="text-block">
+                    <p><strong>الوصف:</strong> النسبة اللي بتحدد بُعد مستويات الشراء والبيع</p>
+                    
+                    <p><strong>الخيارات الشائعة:</strong></p>
+                    <ul>
+                        <li><strong>2.0</strong> = مستويات قريبة (حساسة جداً)</li>
+                        <li><strong>3.0</strong> = المعيار الكلاسيكي ⭐ <strong>موصى به</strong></li>
+                        <li><strong>4.0</strong> = مستويات أوسع (مناسب للتقلبات العالية)</li>
+                    </ul>
+                    
+                    <div class="highlight-box">
+                        <h3>متى تغيرها؟</h3>
+                        <ul>
+                            <li>سوق هادئ → استخدم 2.5-3.0</li>
+                            <li>سوق متقلب → استخدم 3.5-4.0</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Levels Display -->
+            <section id="levels" class="section">
+                <h2 class="section-title">📊 القسم الثاني: عرض المستويات</h2>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>🔵 Highest High (أعلى قمة)</h4>
+                        <p><strong>الوصف:</strong> يحدد أعلى سعر في الفترة المحددة</p>
+                        <p><strong>الفائدة:</strong> مقاومة قوية جداً - السوق بيحترمها عادة</p>
+                        <p><strong>اللون:</strong> أزرق (قابل للتخصيص)</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>🟠 Lowest Low (أدنى قاع)</h4>
+                        <p><strong>الوصف:</strong> يحدد أقل سعر في الفترة المحددة</p>
+                        <p><strong>الفائدة:</strong> دعم قوي جداً - السوق بيرتد منه غالباً</p>
+                        <p><strong>اللون:</strong> برتقالي (قابل للتخصيص)</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>🟢 Buy Level (مستوى الشراء)</h4>
+                        <p><strong>الوصف:</strong> منطقة الدعم الديناميكية</p>
+                        <p><strong>متى تستخدمه:</strong></p>
+                        <ul>
+                            <li>دخول صفقات شراء عند الارتداد</li>
+                            <li>وقف خسارة تحته مباشرة</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>🔴 Sell Level (مستوى البيع)</h4>
+                        <p><strong>الوصف:</strong> منطقة المقاومة الديناميكية</p>
+                        <p><strong>متى تستخدمه:</strong></p>
+                        <ul>
+                            <li>جني أرباح عند الوصول له</li>
+                            <li>دخول صفقات بيع عند الارتداد منه</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>⚖️ Pivot (المحور)</h4>
+                        <p><strong>الوصف:</strong> نقطة التوازن بين الشراء والبيع</p>
+                        <p><strong>الفائدة:</strong> السوق يميل للعودة له، اختراقه بقوة = إشارة اتجاه قوي</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Price Tracking -->
+            <section id="tracking" class="section">
+                <h2 class="section-title">🎯 القسم الثالث: تتبع حركة السعر</h2>
+                
+                <div class="success-box">
+                    <h3>🎯 Price Tracking (تفعيل التتبع)</h3>
+                    <p><strong>نظام متقدم لمراقبة لمس السعر للمستويات المهمة</strong></p>
+                    
+                    <p><strong>الفوائد:</strong></p>
+                    <ul class="checklist">
+                        <li>يوريك كل مرة السعر لمس مستوى مهم</li>
+                        <li>يرسم خطوط اتجاه من القمم/القيعان للمسات</li>
+                        <li>يتتبع حتى لمستين صاعدين ولمستين نازلين</li>
+                        <li>يديك رؤية كاملة لسلوك السعر</li>
+                    </ul>
+                </div>
+                
+                <h3 class="section-subtitle">📦 Touch Indicator (نوع المؤشر)</h3>
+                <div class="text-block">
+                    <p><strong>الخيارات:</strong></p>
+                    <ul>
+                        <li><strong>Boxes:</strong> مربعات صغيرة فوق/تحت الشمعة ⬜ <strong>موصى به</strong> ✅</li>
+                        <li><strong>Vertical Lines:</strong> خطوط عمودية عند اللمسة |</li>
+                        <li><strong>Both:</strong> الاتنين مع بعض</li>
+                    </ul>
+                    
+                    <div class="info-box">
+                        <strong>التوصية:</strong> <strong>Boxes</strong> أوضح وأنظف على الشارت 📦
+                    </div>
+                </div>
+                
+                <h3 class="section-subtitle">🎨 ألوان الاتجاهات</h3>
+                <table class="settings-table">
+                    <tr>
+                        <th>نوع الاتجاه</th>
+                        <th>الوصف</th>
+                        <th>المعنى</th>
+                    </tr>
+                    <tr>
+                        <td>🟢 1st Upward</td>
+                        <td>أول لمسة صاعدة من القاع</td>
+                        <td>بداية زخم صعودي محتمل</td>
+                    </tr>
+                    <tr>
+                        <td>💚 2nd Upward</td>
+                        <td>ثاني لمسة صاعدة</td>
+                        <td>تأكيد قوة الاتجاه الصاعد</td>
+                    </tr>
+                    <tr>
+                        <td>🔴 1st Downward</td>
+                        <td>أول لمسة هابطة من القمة</td>
+                        <td>بداية ضغط بيعي محتمل</td>
+                    </tr>
+                    <tr>
+                        <td>❤️ 2nd Downward</td>
+                        <td>ثاني لمسة هابطة</td>
+                        <td>تأكيد قوة الاتجاه الهابط</td>
+                    </tr>
+                </table>
+            </section>
+            
+            <!-- VWAP Analysis -->
+            <section id="vwap" class="section">
+                <h2 class="section-title">🐳 القسم الرابع: تحليل الحيتان (Smart Money)</h2>
+                
+                <div class="highlight-box">
+                    <h3>🐳 Volume Analysis (تحليل الحجم)</h3>
+                    <p><strong>يحسب VWAP - متوسط السعر الموزون بالحجم</strong></p>
+                    
+                    <p><strong>الفائدة الكبرى:</strong></p>
+                    <ul class="checklist">
+                        <li>يكشف مستوى المؤسسات الكبيرة (الحيتان)</li>
+                        <li>يوريك السعر الحقيقي اللي اتداول عنده أكبر فلوس</li>
+                        <li>مستوى مغناطيسي - السعر يميل للرجوع له</li>
+                        <li>معيار احترافي - 85% من المؤسسات تستخدمه!</li>
+                    </ul>
+                </div>
+                
+                <div class="text-block">
+                    <h3>كيف تستخدمه؟</h3>
+                    <ul>
+                        <li>السعر <strong>فوق VWAP</strong> = الحيتان في ربح → اتجاه صاعد قوي 📈</li>
+                        <li>السعر <strong>تحت VWAP</strong> = الحيتان في خسارة → اتجاه هابط قوي 📉</li>
+                        <li>السعر <strong>يلمس VWAP</strong> = نقطة توازن مثالية للدخول/الخروج ⚖️</li>
+                    </ul>
+                </div>
+                
+                <div class="success-box">
+                    <h3>💡 سر احترافي</h3>
+                    <p style="font-size: 20px;">"الحيتان بتشتري <strong>تحت VWAP</strong> وبتبيع <strong>فوق VWAP</strong>. لو عرفت تتاجر معاهم، هتكسب!" 🐳💎</p>
+                </div>
+            </section>
+            
+            <!-- Tips -->
+            <section id="tips" class="section">
+                <h2 class="section-title">💡 نصائح ذهبية للاستخدام</h2>
+                
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h4>1️⃣ ما تزحمش الشارت</h4>
+                        <p>فعّل الخصائص اللي تحتاجها بس. لو الشارت مزدحم، أوقف بعض الخصائص المتقدمة.</p>
+                        <div class="info-box">
+                            <strong>قاعدة:</strong> كل ما أقل = أوضح ✅
+                        </div>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>2️⃣ استخدم الألوان بذكاء</h4>
+                        <p>خلي كل مستوى بلون مختلف ومميز. استخدم ألوان متباينة (مش متشابهة).</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>3️⃣ انتبه لتقاطع المستويات</h4>
+                        <ul>
+                            <li>🎯 VWAP + Buy Level = منطقة شراء قوية جداً</li>
+                            <li>🎯 Sell Level + Gann Resistance = مقاومة حديدية</li>
+                            <li>🎯 3 مستويات متقاربة = منطقة حاسمة جداً</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>4️⃣ تابع اللمسات</h4>
+                        <ul>
+                            <li>لمسة واحدة = احتمال</li>
+                            <li>لمستين = تأكيد قوي ✅</li>
+                            <li>ثلاث لمسات = مستوى قوي جداً 🔥</li>
+                            <li>أربع لمسات أو أكتر = جاهز للكسر! ⚠️</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>5️⃣ استخدم التأكيدات</h4>
+                        <p><strong>لا تدخل صفقة بناءً على المؤشر لوحده!</strong></p>
+                        <ul class="checklist">
+                            <li>تأكيد من حركة السعر (Price Action)</li>
+                            <li>تأكيد من الشموع اليابانية</li>
+                            <li>تأكيد من مؤشرات أخرى (RSI، MACD)</li>
+                            <li>تأكيد من حجم التداول</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <h4>6️⃣ أهمية VWAP 🐳</h4>
+                        <p><strong>لا تتجاهل مستوى الحيتان!</strong> هو أقوى مستوى في المؤشر. 85% من المؤسسات تستخدمه.</p>
+                        <div class="success-box">
+                            <p>السعر يحترم VWAP باستمرار = السوق صحي وقوي ✅</p>
+                            <p>السعر يتجاهل VWAP = السوق مضطرب ⚠️</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Scenarios -->
+            <section id="scenarios" class="section">
+                <h2 class="section-title">🎓 سيناريوهات تطبيقية واقعية</h2>
+                
+                <div class="success-box">
+                    <h3>📈 سيناريو 1: فرصة شراء مثالية</h3>
+                    
+                    <p><strong>الموقف:</strong></p>
+                    <ul class="checklist">
+                        <li>السعر نزل ووصل <strong>Buy Level</strong></li>
+                        <li><strong>VWAP</strong> فوق السعر بشوية</li>
+                        <li>المؤشر رسم <strong>لمسة صاعدة</strong> (مربع أخضر)</li>
+                        <li>السعر بدأ يرتد بشمعة صعودية قوية</li>
+                    </ul>
+                    
+                    <p><strong>القرار:</strong> فرصة شراء قوية! 🟢</p>
+                    
+                    <div class="code-block">
+الدخول: عند إغلاق شمعة الارتداد
+وقف الخسارة: تحت Buy Level بـ 10-20 نقطة
+الهدف الأول: Pivot
+الهدف الثاني: Sell Level
+                    </div>
+                </div>
+                
+                <div class="warning-box">
+                    <h3>📉 سيناريو 2: فرصة بيع محتملة</h3>
+                    
+                    <p><strong>الموقف:</strong></p>
+                    <ul class="checklist">
+                        <li>السعر طلع ووصل <strong>Sell Level</strong></li>
+                        <li><strong>VWAP</strong> تحت السعر</li>
+                        <li>المؤشر رسم <strong>لمسة هابطة</strong> (مربع أحمر)</li>
+                        <li>ظهر <strong>اتجاه هابط أول</strong> (خط أحمر فاتح)</li>
+                    </ul>
+                    
+                    <p><strong>القرار:</strong> فرصة بيع قوية! 🔴</p>
+                    
+                    <div class="code-block">
+الدخول: عند إغلاق شمعة الارتداد الهابطة
+وقف الخسارة: فوق Sell Level بـ 10-20 نقطة
+الهدف الأول: Pivot
+الهدف الثاني: Buy Level
+                    </div>
+                </div>
+                
+                <div class="info-box">
+                    <h3>⚠️ سيناريو 3: تحذير - لا تدخل!</h3>
+                    
+                    <p><strong>الموقف:</strong></p>
+                    <ul>
+                        <li>السعر بين <strong>Buy Level</strong> و <strong>Sell Level</strong> (في المنتصف) ⚠️</li>
+                        <li>السعر يتذبذب حول <strong>VWAP</strong> بدون اتجاه واضح ⚠️</li>
+                        <li><strong>ما فيش</strong> لمسات واضحة أو خطوط اتجاه ⚠️</li>
+                    </ul>
+                    
+                    <p><strong>القرار: انتظر! 🛑</strong></p>
+                    
+                    <p><strong>لا تدخل لأن:</strong> السوق في نطاق ضيق (Range)، ما فيش اتجاه واضح، احتمال حركة عشوائية</p>
+                    
+                    <p><strong>الأفضل:</strong> انتظر لما السعر يقرب من Buy أو Sell مع تأكيد ✅</p>
+                </div>
+            </section>
+            
+            <!-- CTA -->
+            <div class="cta-section" id="contact">
+                <h2>🔥 جاهز لتحويل تداولك للمستوى التالي؟</h2>
+                <p style="font-size: 20px; margin: 20px 0;">المؤشر متاح بدعوة خاصة فقط - الأماكن محدودة!</p>
+                
+                <div class="highlight-box" style="background: white; color: #333; margin: 30px auto; max-width: 600px;">
+                    <h3>✅ ماذا تحصل عليه؟</h3>
+                    <ul class="checklist">
+                        <li>المؤشر الكامل - كل الخصائص</li>
+                        <li>التحديثات المستمرة - مجاناً مدى الحياة</li>
+                        <li>الدعم الفني المباشر</li>
+                        <li>دليل الاستخدام بالعربي</li>
+                        <li>مجتمع حصري للمتداولين</li>
+                        <li>إعدادات مخصصة لأسلوبك</li>
+                    </ul>
+                </div>
+                
+                <a href="https://www.tradingview.com/u/Magic_xD/" class="cta-button" target="_blank">
+                    📞 تواصل معنا للحصول على دعوتك
+                </a>
+                
+                <p style="margin-top: 30px; font-size: 18px;">TradingView: @Magic_xD</p>
+            </div>
+            
+            <!-- Warning -->
+            <section class="section">
+                <div class="warning-box">
+                    <h2>⚠️ تنبيهات مهمة</h2>
+                    
+                    <h3>🚨 المؤشر أداة - مش عصا سحرية!</h3>
+                    
+                    <p><strong>المؤشر يساعدك لكن:</strong></p>
+                    <ul>
+                        <li>❌ <strong>ما يضمن أرباح</strong> - التداول فيه مخاطرة دائماً</li>
+                        <li>❌ <strong>ما يستبدل خبرتك</strong> - لازم تفهم السوق</li>
+                        <li>❌ <strong>ما يلغي إدارة المخاطر</strong> - دائماً استخدم وقف خسارة</li>
+                    </ul>
+                    
+                    <h3 style="margin-top: 30px;">💡 النجاح يحتاج:</h3>
+                    <ol style="font-size: 20px; line-height: 2;">
+                        <li><strong>التعلم المستمر</strong> 📚</li>
+                        <li><strong>الانضباط</strong> 🎯</li>
+                        <li><strong>إدارة المخاطر</strong> 🛡️</li>
+                        <li><strong>الصبر</strong> ⏰</li>
+                        <li><strong>الممارسة</strong> 💪</li>
+                    </ol>
+                    
+                    <p style="font-size: 22px; margin-top: 30px;"><strong>المؤشر يختصر الطريق - لكن لازم تمشيه أنت!</strong> 🚶‍♂️✨</p>
+                </div>
+            </section>
+            
+            <!-- Summary -->
+            <section class="section">
+                <div class="highlight-box">
+                    <h2 style="text-align: center; font-size: 36px; margin-bottom: 30px;">🎉 الخلاصة</h2>
+                    
+                    <p style="font-size: 20px; text-align: center; margin-bottom: 30px;"><strong>Dynamic Gann Square Pro</strong> هو:</p>
+                    
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <h4>🎯 نظام تداول متكامل</h4>
+                            <p>مش مجرد مؤشر - نظام كامل للتحليل والتنفيذ</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <h4>🐳 يكشف المؤسسات الكبيرة</h4>
+                            <p>تداول مع الأقوياء وشوف فين الحيتان</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <h4>📊 دقيق وعلمي</h4>
+                            <p>مبني على أسس رياضية وهندسية مثبتة</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <h4>⚡ سريع وأوتوماتيكي</h4>
+                            <p>يوفر وقتك ومجهودك - كل حاجة تلقائية</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <h4>🎨 واضح وقابل للتخصيص</h4>
+                            <p>يناسب أسلوبك وذوقك في التداول</p>
+                        </div>
+                        
+                        <div class="feature-card">
+                            <h4>🎓 سهل للمبتدئ، قوي للمحترف</h4>
+                            <p>ينمو معاك من البداية للاحتراف</p>
+                        </div>
+                    </div>
+                    
+                    <p style="text-align: center; font-size: 24px; margin-top: 40px; color: #92400e;">
+                        <strong>استثمر في أدواتك = استثمر في نجاحك!</strong> 💎📈
+                    </p>
+                </div>
+            </section>
+            
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p style="font-size: 24px; margin-bottom: 20px;"><strong>Dynamic Gann Square Pro™</strong></p>
+            <p>حقوق الطبع محفوظة © 2025</p>
+            <p><strong>Mr. Ahmad & Magic_xD</strong></p>
+            <p style="margin-top: 30px;">TradingView: <a href="https://www.tradingview.com/u/Magic_xD/" style="color: #fbbf24;" target="_blank">@Magic_xD</a></p>
+            <p style="margin-top: 20px; font-size: 14px; opacity: 0.8;">
+                هذا المؤشر للأغراض التعليمية. التداول ينطوي على مخاطر. استخدم إدارة المخاطر دائماً.
+            </p>
+        </div>
+    </div>
+    
+    <!-- Smooth Scroll Script -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add print functionality
+        function printGuide() {
+            window.print();
+        }
+        
+        // Add download as PDF hint
+        console.log('💡 نصيحة: لتحويل هذه الصفحة لـ PDF، اضغط Ctrl+P (أو Cmd+P على Mac) واختر "Save as PDF"');
+    </script>
+</body>
+</html>
